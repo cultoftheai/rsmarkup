@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["crates/rsmarkup_macros", "crates/rsmarkup"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "MIT"
+repository = "https://github.com/cultoftheai/rsmarkup"
+
+[workspace.dependencies]
+gpui = { version = "0.2.2", features = ["runtime_shaders"] }
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
+rsmarkup_macros = { path = "crates/rsmarkup_macros", version = "0.1.0" }
+trybuild = "1"
